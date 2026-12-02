@@ -3,40 +3,12 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        144,
-        187
+        145,
+        188
       ]
     }
   ],
   "- [kc] kettle-jem/prepare: updated 8 project files:\n- configuration (1)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        71,
-        125
-      ]
-    }
-  ],
-  "- [kc] kettle-jem/template: updated 1 project file:\n- other (1)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        94,
-        166
-      ]
-    }
-  ],
-  "- code and tests (1)\n- dependencies (2)": [
-    {
-      "file": "CHANGELOG.md",
-      "lines": [
-        30,
-        76,
-        209
-      ]
-    }
-  ],
-  "- configuration (1)\n- dependencies (7)": [
     {
       "file": "CHANGELOG.md",
       "lines": [
@@ -45,13 +17,41 @@
       ]
     }
   ],
-  "- dependencies (2)\n- documentation (1)": [
+  "- [kc] kettle-jem/template: updated 1 project file:\n- other (1)": [
+    {
+      "file": "CHANGELOG.md",
+      "lines": [
+        95,
+        167
+      ]
+    }
+  ],
+  "- code and tests (1)\n- dependencies (2)": [
     {
       "file": "CHANGELOG.md",
       "lines": [
         31,
         77,
-        111
+        210
+      ]
+    }
+  ],
+  "- configuration (1)\n- dependencies (7)": [
+    {
+      "file": "CHANGELOG.md",
+      "lines": [
+        73,
+        127
+      ]
+    }
+  ],
+  "- dependencies (2)\n- documentation (1)": [
+    {
+      "file": "CHANGELOG.md",
+      "lines": [
+        32,
+        78,
+        112
       ]
     }
   ],
@@ -59,9 +59,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        32,
-        112,
-        131
+        113,
+        132
       ]
     }
   ],
@@ -69,8 +68,9 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        78,
-        150
+        33,
+        79,
+        151
       ]
     }
   ],
@@ -78,8 +78,8 @@
     {
       "file": "CHANGELOG.md",
       "lines": [
-        79,
-        151
+        80,
+        152
       ]
     }
   ],
