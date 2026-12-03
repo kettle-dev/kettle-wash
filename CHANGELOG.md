@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.16] - 2026-12-03
+
+- TAG: [v0.1.16][0.1.16t]
+- COVERAGE: 100.00% -- 63/63 lines in 2 files
+- BRANCH COVERAGE: 86.36% -- 19/22 branches in 2 files
+- 33.33% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 25 project files since the last release:
   - code and tests (1)
   - configuration (1)
@@ -39,17 +56,11 @@ Please file a bug if you notice a violation of semantic versioning.
   characters by removing duplicate sections, a hardcoded local path, and
   IDE-specific tool names.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [0.1.15] - 2026-11-27
 
@@ -395,7 +406,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Package configured license files in gem release file lists.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.15...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.16...HEAD
+[0.1.16]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.15...v0.1.16
+[0.1.16t]: https://github.com/kettle-dev/kettle-wash/releases/tag/v0.1.16
 [0.1.15]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.14...v0.1.15
 [0.1.15t]: https://github.com/kettle-dev/kettle-wash/releases/tag/v0.1.15
 [0.1.14]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.13...v0.1.14
