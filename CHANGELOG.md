@@ -20,6 +20,25 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.17] - 2026-12-03
+
+- TAG: [v0.1.17][0.1.17t]
+- COVERAGE: 100.00% -- 63/63 lines in 2 files
+- BRANCH COVERAGE: 86.36% -- 19/22 branches in 2 files
+- 33.33% documented
+
+### Added
+
 - kettle-jem-template-20261025-001 - Duel performance regression guards: the
   Perf workflow compares each pull request, each push to main, and, on a
   schedule, the last release, and `rake duel` compares local changes, with
@@ -37,14 +56,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261203-007 - Split non-Linux CI lanes (macOS and
   Windows) out of `.github/workflows/current.yml` into `.github/workflows/platforms.yml`
   (with `fail-fast: false`) so macOS runner starvation does not turn the Current MRI badge red.
-
-### Deprecated
-
-### Removed
-
-### Fixed
-
-### Security
 
 ## [0.1.16] - 2026-12-03
 
@@ -422,7 +433,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Package configured license files in gem release file lists.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.16...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.17...HEAD
+[0.1.17]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.16...v0.1.17
+[0.1.17t]: https://github.com/kettle-dev/kettle-wash/releases/tag/v0.1.17
 [0.1.16]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.15...v0.1.16
 [0.1.16t]: https://github.com/kettle-dev/kettle-wash/releases/tag/v0.1.16
 [0.1.15]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.14...v0.1.15
