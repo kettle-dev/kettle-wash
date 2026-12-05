@@ -22,14 +22,6 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
-- [kc] kettle-jem/template: updated 12 project files since the last release:
-  - code and tests (1)
-  - dependencies (9)
-  - other (2)
-
-- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
-  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
-
 ### Deprecated
 
 ### Removed
@@ -37,6 +29,23 @@ Please file a bug if you notice a violation of semantic versioning.
 ### Fixed
 
 ### Security
+
+## [0.1.18] - 2026-12-04
+
+- TAG: [v0.1.18][0.1.18t]
+- COVERAGE: 100.00% -- 63/63 lines in 2 files
+- BRANCH COVERAGE: 86.36% -- 19/22 branches in 2 files
+- 33.33% documented
+
+### Changed
+
+- [kc] kettle-jem/template: updated 12 project files since the last release:
+  - code and tests (1)
+  - dependencies (9)
+  - other (2)
+
+- kettle-jem-template-20261204-001 - Documented the `autoload` library-loading
+  convention and the `kettle-jem`-managed `version.rb` `require_relative` exception in `AGENTS.md`.
 
 ## [0.1.17] - 2026-12-04
 
@@ -441,7 +450,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Package configured license files in gem release file lists.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.17...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.18...HEAD
+[0.1.18]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.17...v0.1.18
+[0.1.18t]: https://github.com/kettle-dev/kettle-wash/releases/tag/v0.1.18
 [0.1.17]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.16...v0.1.17
 [0.1.17t]: https://github.com/kettle-dev/kettle-wash/releases/tag/v0.1.17
 [0.1.16]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.15...v0.1.16
