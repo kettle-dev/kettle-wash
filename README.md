@@ -502,6 +502,7 @@ Thanks for RTFM. ☺️
 [💎d-in-dvcs]: https://railsbling.com/posts/dvcs/put_the_d_in_dvcs/
 
 <!-- kettle-jem:metadata:start -->
+
 | Field | Value |
 |---|---|
 | Package | kettle-wash |
@@ -510,4 +511,5 @@ Thanks for RTFM. ☺️
 | Source | https://github.com/kettle-dev/kettle-wash |
 | License | `AGPL-3.0-only` OR `PolyForm-Small-Business-1.0.0` OR `LicenseRef-Big-Time-Public-License` |
 | Funding | https://github.com/sponsors/pboling, https://ko-fi.com/pboling, https://liberapay.com/pboling/donate, https://opencollective.com/kettle-dev, https://thanks.dev/u/gh/pboling, https://www.buymeacoffee.com/pboling |
+
 <!-- kettle-jem:metadata:end -->
