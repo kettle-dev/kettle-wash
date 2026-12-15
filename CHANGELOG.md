@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [0.1.21] - 2026-12-15
+
+- TAG: [v0.1.21][0.1.21t]
+- COVERAGE: 100.00% -- 63/63 lines in 2 files
+- BRANCH COVERAGE: 86.36% -- 19/22 branches in 2 files
+- 33.33% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 14 project files since the last release:
   - code and tests (1)
   - dependencies (7)
@@ -29,10 +46,6 @@ Please file a bug if you notice a violation of semantic versioning.
   - other (4)
 
 - kettle-jem-template-20261212-003 - Update the generated Discord notifier workflow to pin sarisia/actions-status-discord v1.17.0.
-
-### Deprecated
-
-### Removed
 
 ### Fixed
 
@@ -45,8 +58,6 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261213-001 - `.gitignore` no longer ignores the main `Gemfile.lock`: templating removes legacy `Gemfile.lock`, `/Gemfile.lock`, and `**/Gemfile.lock` rules, because the lockfile must be committed.
 
 - kettle-jem-template-20261213-002 - Direct-sibling Gemfile wiring now covers sibling gems checked out in a directory with a different name (for example the `ruby-openid` gem in `ruby-openid2/`), passing nomono a `subdirs:` map, so the family `*_DEV` variable resolves them locally.
-
-### Security
 
 ## [0.1.20] - 2026-12-12
 
@@ -531,7 +542,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - Package configured license files in gem release file lists.
 
-[Unreleased]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.20...HEAD
+[Unreleased]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.21...HEAD
+[0.1.21]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.20...v0.1.21
+[0.1.21t]: https://github.com/kettle-dev/kettle-wash/releases/tag/v0.1.21
 [0.1.20]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.19...v0.1.20
 [0.1.20t]: https://github.com/kettle-dev/kettle-wash/releases/tag/v0.1.20
 [0.1.19]: https://github.com/kettle-dev/kettle-wash/compare/v0.1.18...v0.1.19
