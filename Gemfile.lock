@@ -10,7 +10,7 @@ GIT
 PATH
   remote: .
   specs:
-    kettle-wash (0.1.21)
+    kettle-wash (0.1.22)
       version_gem (~> 1.1, >= 1.1.19)
 
 GEM
@@ -746,7 +746,7 @@ CHECKSUMS
   kettle-rb (0.1.29) sha256=9494b96bc4b5f0cdb9cf800e27922f5ce072cb81b48a299639c7ad936c49ff54
   kettle-soup-cover (3.0.23) sha256=d98d9779f2eb8a3a8fc1a4a6b87b4a2454121d6800af233cc54e78fd195c2416
   kettle-test (2.0.37) sha256=ef404eeffeccc56f6d73baf2fe991d61dde89fb5f2fb106b1194986ba516f25f
-  kettle-wash (0.1.21)
+  kettle-wash (0.1.22)
   kramdown (2.6.1) sha256=fbef3479b69c875aacb118dde77a40d6cc3a91e2c1d505a4c3f3f9e92d142641
   kramdown-parser-gfm (1.1.0) sha256=fb39745516427d2988543bf01fc4cf0ab1149476382393e0e9c48592f6581729
   language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
